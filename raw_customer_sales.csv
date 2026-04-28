@@ -1,0 +1,14 @@
+Customer_ID,Name,Gender,DOB,Email,Country,Purchase_Date,Product,Category,Price,Quantity,Payment_Method
+C001,Anil Kumar,M,1999-05-14,anil@gmail.com,India,2024/01/15,Laptop,Electronics,55000,1,Credit Card
+C002,Sneha Reddy,F,2001-08-22,sneha@gmail.com,India,15-02-2024,Mobile,Electronics,20000,2,Debit Card
+C003,Rahul Sharma,M,1998-12-05,,India,2024-03-10,Headphones,Electronics,1500,1,UPI
+C004,Priya Singh,F,2000/07/18,priya@gmail,India,2024-04-05,Tablet,Electronics,25000,1,Credit Card
+C005,Amit Verma,M,1997-03-25,amit@gmail.com,India,05/05/2024,Camera,Electronics,70000,1,Debit Card
+C006,Neha Gupta,F,2002-11-30,neha@gmail.com,India,2024-06-12,Laptop,Electronics,55000,1,Cash
+C006,Neha Gupta,F,2002-11-30,neha@gmail.com,India,2024-06-12,Laptop,Electronics,55000,1,Cash
+C007,Ravi Kumar,M,1995-09-10,ravi@gmail.com,India,2024-07-01,TV,Electronics,120000,1,Credit Card
+C008,Divya Nair,F,2003-02-14,divya@gmail.com,India,2024-08-21,Mobile,Electronics,18000,3,UPI
+C009,Arjun Das,M,1996-06-08,arjun@gmail.com,India,2024-09-10,Laptop,Electronics,999999,1,Credit Card
+C010,Kavya Iyer,F,,kavya@gmail.com,India,2024-10-05,Headphones,Electronics,2000,2,Debit Card
+C011,Manoj Kumar,M,1994-01-01,manoj@gmail.com,India,2024-11-11,Camera,Electronics,-5000,1,Cash
+C012,Ananya Sharma,F,2001-04-17,ananya@gmail.com,India,2024-12-01,Tablet,Electronics,25000,,UPI

@@ -1,0 +1,13 @@
+Column Name,Data Type,Description
+Customer_ID,object,Unique customer ID
+Name,object,Customer name
+Gender,object,Gender
+DOB,object,Date of Birth
+Email,object,Email ID
+Country,object,Country
+Purchase_Date,object,Purchase Date
+Product,object,Product name
+Category,object,Product category
+Price,int64,Price of product
+Quantity,float64,Quantity purchased
+Payment_Method,object,Payment method

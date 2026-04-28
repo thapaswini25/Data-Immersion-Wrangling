@@ -1,0 +1,11 @@
+Customer_ID,Name,Gender,DOB,Email,Country,Purchase_Date,Product,Category,Price,Quantity,Payment_Method,Age
+C001,Anil Kumar,M,1999-05-14,anil@gmail.com,India,2024-01-15,Laptop,Electronics,55000,1,Credit Card,26.0
+C002,Sneha Reddy,F,2001-08-22,sneha@gmail.com,India,,Mobile,Electronics,20000,2,Debit Card,24.0
+C003,Rahul Sharma,M,1998-12-05,unknown@gmail.com,India,,Headphones,Electronics,1500,1,UPI,27.0
+C004,Priya Singh,F,,priya@gmail,India,,Tablet,Electronics,25000,1,Credit Card,
+C005,Amit Verma,M,1997-03-25,amit@gmail.com,India,,Camera,Electronics,70000,1,Debit Card,29.0
+C006,Neha Gupta,F,2002-11-30,neha@gmail.com,India,,Laptop,Electronics,55000,1,Cash,23.0
+C007,Ravi Kumar,M,1995-09-10,ravi@gmail.com,India,,TV,Electronics,120000,1,Credit Card,30.0
+C008,Divya Nair,F,2003-02-14,divya@gmail.com,India,,Mobile,Electronics,18000,3,UPI,23.0
+C010,Kavya Iyer,F,2000-01-01,kavya@gmail.com,India,,Headphones,Electronics,2000,2,Debit Card,26.0
+C012,Ananya Sharma,F,2001-04-17,ananya@gmail.com,India,,Tablet,Electronics,25000,1,UPI,25.0
